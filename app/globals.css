@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto-sans-tc), ui-sans-serif, system-ui, sans-serif;
+  --color-tomato: #e85d4c;
+  --color-tomato-dark: #c94a3a;
+  --color-leaf: #4caf7a;
+  --color-leaf-dark: #3d9463;
+  --color-cream: #faf8f5;
+  --color-ink: #2c2c2c;
+  --color-muted: #8a8580;
+  --color-border: #e8e4df;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  min-height: 100vh;
+}
+
+@keyframes pulse-ring {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 0.2;
+  }
+}
+
+.timer-ring-active {
+  animation: pulse-ring 2s ease-in-out infinite;
+}
